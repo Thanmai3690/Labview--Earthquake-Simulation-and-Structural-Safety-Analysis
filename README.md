@@ -1,0 +1,1 @@
+# Labview--Earthquake-Simulation-and-Structural-Safety-Analysis
